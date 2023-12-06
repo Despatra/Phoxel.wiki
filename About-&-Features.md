@@ -1,0 +1,5 @@
+# About:
+Photonified uses many optimizations to make the game as fast and visually appealing as possible within the confines of Minecraft:Java
+
+# Features:
+* Shadows (for all lights)
