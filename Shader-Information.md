@@ -1,7 +1,7 @@
 # Features
 ## Path Tracer
 ### Visual Enhancements
-* Traced Lights - These are lights the shader knows the location of, so it directly traces to the light rather than hoping it bounces into it
+* Explicit Light Sampling
 * Global Illumination (GI)
 * Non-Screen-Space Reflections
 * Fresnel's Law
