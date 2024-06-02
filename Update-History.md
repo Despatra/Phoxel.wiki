@@ -5,7 +5,7 @@
 >
 > +Voxelization
 >
-> +Explicit Light Sampling for sun and moon
+> +Explicit Light Sampling for the sun, moon, and handheld lights
 >
 > +Used Beam optimization (using the rasterized image as the first intersection)
 >
@@ -14,6 +14,8 @@
 > -Uses vanilla lighting for block lights
 >
 > -Incorrect entity rendering.
+>
+> -Handheld lights are limited
 ## Release Beta 0.1.0
 > Released May 23rd, 2024
 >
