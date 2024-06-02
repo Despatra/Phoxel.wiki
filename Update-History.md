@@ -43,4 +43,4 @@
 >
 > -Poor texture handling, which led to *very* flickery textures and reflections
 >
-> -SeusPBR still unsupported, leading to strange results when used
+> -SeusPBR unsupported, leading to strange results when used
