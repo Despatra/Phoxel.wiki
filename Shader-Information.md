@@ -11,13 +11,12 @@ Performance Enhancements
 * Beam Optimization
 
 Raster Rendering
-* Averaged Texture Color and Specular Storage (Voxel Reflections an GI)
 * Binary Search Based Parallax Occlusion Mapping (POM)
 * Normal Mapping
 
 Camera
-* Temporal Anti-aliasing (TAA)
-* Depth of Field (DOF) blur
+* Temporal Anti-aliasing (TAA) - currently broke
+* Depth of Field (DOF) blur - currently broke
 * Simple AI Denoiser
 ## Basic Information
 This is essentially a more detailed explanation of the information found in "About" in the shader settings page
