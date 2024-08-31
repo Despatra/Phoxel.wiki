@@ -1,23 +1,23 @@
 ## Features
-Visual Enhancements
+### Visual Enhancements
 * Explicit Light Sampling (ELS)
 * Global Illumination (GI)
-* Screen-Space & Voxel Reflections
+* World Space Reflections
 * Fresnel's Law
 * Normal Distributed Ray Scattering
 
-Performance Enhancements
+### Performance Enhancements
 * DDA Based Voxel Tracing
 * Beam Optimization
 
-Raster Rendering
+### Raster Rendering
 * Binary Search Based Parallax Occlusion Mapping (POM)
 * Normal Mapping
 
 Camera
 * Temporal Anti-aliasing (TAA) - currently broke
 * Depth of Field (DOF) blur - currently broke
-* Simple AI Denoiser
+
 ## Basic Information
 This is essentially a more detailed explanation of the information found in "About" in the shader settings page
 
