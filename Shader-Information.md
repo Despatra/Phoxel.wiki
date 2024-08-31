@@ -14,7 +14,7 @@
 * Binary Search Based Parallax Occlusion Mapping (POM)
 * Normal Mapping
 
-Camera
+### Camera
 * Temporal Anti-aliasing (TAA) - currently broke
 * Depth of Field (DOF) blur - currently broke
 
