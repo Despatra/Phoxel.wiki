@@ -1,22 +1,28 @@
 ## Features
-### Visual Enhancements
+### Visuals
 * Explicit Light Sampling (ELS)
 * Global Illumination (GI)
 * World Space Reflections
 * Fresnel's Law
 * Normal Distributed Ray Scattering
+* Rayleigh Atmosphere Scattering
+* Lighting Pixel locking
 
-### Performance Enhancements
+### Performance
 * DDA Based Voxel Tracing
 * Beam Optimization
+* Controllable Render Scale
 
-### Raster Rendering
-* Binary Search Based Parallax Occlusion Mapping (POM)
+### Raster
+* Parallax Occlusion Mapping (POM)
 * Normal Mapping
+* Specular Texturing
 
-### Camera
+### Post Processing
 * Temporal Anti-aliasing (TAA) - currently broke
 * Depth of Field (DOF) blur - currently broke
+* Brightness and Gamma control
+* Panorama / Debug View
 
 ## Basic Information
 This is essentially a more detailed explanation of the information found in "About" in the shader settings page
