@@ -16,7 +16,7 @@
 > -Incorrect entity rendering.
 >
 > -Handheld lights are limited
-## Release Beta 0.1.0
+## Release Beta 0.1
 > Released May 23rd, 2024
 >
 > Fixed entity rendering, and un-voxelized many partial blocks, first publicly available release.
@@ -28,7 +28,7 @@
 > +Very basic denoiser added
 >
 > -Settings menu was unorganized
-## Release Beta 0.2.0
+## Release Beta 0.2
 > Released May 23rd, 2024
 >
 > Added LabPBR support, reflections, and cleaned up the menu.
@@ -41,6 +41,15 @@
 >
 > +Clean menu with useful information
 >
+> -SeusPBR unsupported, leading to strange results when used
+## Release Beta 0.3
+> +-Blocklights were now *sort of* supported, just being screenspace and poorly traced
+> 
+> +Voxels now inherited color from the textures they had
+> 
 > -Poor texture handling, which led to *very* flickery textures and reflections
 >
-> -SeusPBR unsupported, leading to strange results when used
+## Release Beta 0.4
+> +Brightness and Gamma sliders added to camera
+> 
+> +Reflections now averaged the color of thier texture over time for better results
