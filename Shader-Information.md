@@ -1,5 +1,3 @@
-### This is essentially a more detailed explanation of everything you can find in the shaderpack
-
 ## About
 
 
