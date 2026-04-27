@@ -10,10 +10,3 @@ Light Samples
 
 Fog Samples
 > How many points we sample light in the current volume, the current volume being most commonly the atmosphere
-
-## Post Processing
-Temporal Accumulation
-> Max number of frames we accumulate across time, using previously rendered frames as more samples. currently will lead to blurring, especially on moving objects
-
-Depth of Field
-> Blurs the screen at points considered out of focus
